@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 
-APP_VERSION = "v4.0"
+APP_VERSION = "v4.1"
 
-USER_AGENT = "Scrapy Scraper/4.0"
+USER_AGENT = "Scrapy Scraper/4.1"
 
 def banner():
 	"""
@@ -10,7 +10,7 @@ def banner():
 	"""
 	print("#########################################################################")
 	print("#                                                                       #")
-	print("#                          Scrapy Scraper v4.0                          #")
+	print("#                          Scrapy Scraper v4.1                          #")
 	print("#                                     by Ivan Sincek                    #")
 	print("#                                                                       #")
 	print("# Probe, crawl, scrape, and screenshot websites.                        #")

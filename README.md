@@ -57,7 +57,7 @@ python3 -m pip install --upgrade build
 
 python3 -m build
 
-python3 -m pip install dist/scrapy-scraper-4.0-py3-none-any.whl
+python3 -m pip install dist/scrapy-scraper-4.1-py3-none-any.whl
 ```
 
 ## How to Run
@@ -77,7 +77,7 @@ scrapy-scraper -u urls.txt -o results.json -a random -s 2 -rs -p -ss screenshots
 ## Usage
 
 ```fundamental
-Scrapy Scraper v4.0 ( github.com/ivan-sincek/scrapy-scraper )
+Scrapy Scraper v4.1 ( github.com/ivan-sincek/scrapy-scraper )
 
 Usage:   scrapy-scraper -u urls                     -o out          [-d downloads] [-ss screenshots]
 Example: scrapy-scraper -u https://example.com/home -o results.json [-d downloads] [-ss screenshots]
@@ -138,7 +138,7 @@ COOKIE
     -b, --cookie = PHPSESSIONID=3301 | etc.
 USER AGENT
     User agent to use
-    Default: Scrapy Scraper/4.0
+    Default: Scrapy Scraper/4.1
     -a, --user-agent = random[-all] | curl/3.30.1 | etc.
 PROXY
     Web proxy to use

@@ -88,7 +88,7 @@ class ScrapyScraperSpider(scrapy.Spider):
 		else:
 			general.print_red("Domain whitelisting is off!")
 
-	def start_requests(self):
+	async def start(self):
 		"""
 		Main method.
 		"""
@@ -412,7 +412,7 @@ class ScrapyScraper:
 		settings["COOKIES_ENABLED"         ] = True
 		settings["DOWNLOAD_TIMEOUT"        ] = self.__request_timeout # connect / read timeout
 		settings["DOWNLOAD_DELAY"          ] = self.__sleep
-		settings["RANDOMIZE_DOWNLOAD_DELAY"] = self.__random_sleep
+		settings["DOWNLOAD_DELAY_JITTER"   ] = 0.5 if self.__random_sleep else 0 # vary between '0.5 * sleep' and '1.5 * sleep'
 		settings["HTTPPROXY_ENABLED"       ] = bool(self.__proxy)
 		# --------------------------------
 		settings["EXTENSIONS"]["scrapy.extensions.throttle.AutoThrottle"] = 100
